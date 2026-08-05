@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Quick Loan Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>Quick Loan Services</h1>
+<p>Fast & Easy Loans</p>
+
+<button onclick="show('login')">Login</button>
+<button onclick="show('signup')">Sign Up</button>
+
+<form id="login">
+<input type="email" placeholder="Email" required><br><br>
+<input type="password" placeholder="Password" required><br><br>
+<button>Login</button>
+</form>
+
+<form id="signup" style="display:none;">
+<input type="text" placeholder="Full Name" required><br><br>
+<input type="email" placeholder="Email" required><br><br>
+<input type="password" placeholder="Password" required><br><br>
+<button>Sign Up</button>
+</form>
+
+<p id="text">Don't have an account?
+<a href="#" onclick="show('signup')">Sign Up</a></p>
+
+</div>
+
+<script>
+function show(x){
+document.getElementById("login").style.display=(x=="login")?"block":"none";
+document.getElementById("signup").style.display=(x=="signup")?"block":"none";
+document.getElementById("text").innerHTML=(x=="login")?
+"Don't have an account? <a href='#' onclick=\"show('signup')\">Sign Up</a>":
+"Already have an account? <a href='#' onclick=\"show('login')\">Login</a>";
+}
+</script>
+
+</body>
+</html>
